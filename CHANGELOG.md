@@ -2,6 +2,13 @@
 
 Versioning semantico: MAJOR.MINOR.PATCH (es. v1.1.0 = nuova funzione, v1.0.1 = correzione).
 
+## v9.16.0
+- Nuovo case study Star Streaks (terzo, accent corallo); Italdesign DS primo; case AI nascosto.
+- Rimosso bordo AI arcobaleno dalla prima card.
+- Hero: impugnature volante ai lati del TV (visibili anche in UX Dash e al cambio lingua).
+- Angoli del TV restano tondi all'apertura dei case study.
+- Testi: "For over five years", riga sull'AI nel workflow, nota token dimostrativi.
+
 ## v9.15.0
 - Hero turned into a 3D TV with back LEDs (ambilight) instead of particles; intro removed.
 - Netflix intro inside the TV now shows the case study card content.
