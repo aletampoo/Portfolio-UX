@@ -2,6 +2,9 @@
 
 Versioning semantico: MAJOR.MINOR.PATCH (es. v1.1.0 = nuova funzione, v1.0.1 = correzione).
 
+## v9.16.2
+- Hero: spazio sopra e sotto il display bilanciato su ogni schermo (menu → TV e TV → Projects).
+
 ## v9.16.1
 - Hero: rimosse le impugnature del volante e la cornice in carbonio; resta solo il display, a dimensione piena.
 

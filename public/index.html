@@ -2791,5 +2791,23 @@ setInterval(wire,500);wire();
 })();
 </script>
 <style>#c3 .ff .nfv{border-radius:inherit!important;overflow:hidden!important;clip-path:inset(0 round 20px)}#c3 .ff .nfv .nft,#c3 .ff .nfv .th{border-radius:inherit!important}@media(max-width:760px){#c3 .ff .nfv{clip-path:inset(0 round 16px)}}</style>
+<script>
+/* ===== hero: spazio sopra/sotto bilanciato ===== */
+(function(){
+function fit(){var st=document.querySelector("header#top .stage"),c3=document.getElementById("c3"),ff=c3&&c3.querySelector(".ff"),row=document.getElementById("row"),nav=document.querySelector("nav");
+ if(!st||!ff||!row)return;var sc=document.querySelector(".screen");if(sc&&sc.classList.contains("full"))return;
+ var vh=innerHeight,mob=c3.clientWidth<=640,nb=nav?Math.max(0,nav.getBoundingClientRect().bottom):64;
+ var T=mob?44:Math.min(88,Math.max(52,vh*.07)),B=mob?64:Math.min(112,Math.max(72,vh*.09));
+ for(var k=0;k<3;k++){var h=ff.offsetHeight,y=nb+T;
+  ff.style.setProperty("top",(mob?y:y+h/2)+"px","important");
+  var fb=y+h,H=Math.ceil((fb+44)/.88);
+  st.style.setProperty("height",H+"px","important");
+  row.style.setProperty("margin-top",(fb+B-28-H)+"px","important")}}
+var q=0;function go(){if(q)return;q=requestAnimationFrame(function(){q=0;fit()})}
+addEventListener("resize",go);addEventListener("load",go);if(document.fonts)document.fonts.ready.then(go);
+var c3=document.getElementById("c3");if(c3&&window.MutationObserver)new MutationObserver(go).observe(c3,{childList:true});
+go();setTimeout(go,600);setTimeout(go,2000);setInterval(go,700);
+})();
+</script>
 </body>
 </html>
