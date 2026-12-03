@@ -2,6 +2,9 @@
 
 Versioning semantico: MAJOR.MINOR.PATCH (es. v1.1.0 = nuova funzione, v1.0.1 = correzione).
 
+## v9.16.1
+- Hero: rimosse le impugnature del volante e la cornice in carbonio; resta solo il display, a dimensione piena.
+
 ## v9.16.0
 - Nuovo case study Star Streaks (terzo, accent corallo); Italdesign DS primo; case AI nascosto.
 - Rimosso bordo AI arcobaleno dalla prima card.
