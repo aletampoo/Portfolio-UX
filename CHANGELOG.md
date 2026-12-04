@@ -2,6 +2,10 @@
 
 Versioning semantico: MAJOR.MINOR.PATCH (es. v1.1.0 = nuova funzione, v1.0.1 = correzione).
 
+## v10.0.1
+- Lingua predefinita sempre inglese (la scelta IT vale solo per la sessione).
+- Fix "Hold to pulse": ora funziona tutte le volte, non solo la prima.
+
 ## v10.0.0
 - Nuovo design completo: tema scuro con interruttore chiaro, Manrope + Geist Mono.
 - Hero con campo di punti che reagisce al cursore e 6 componenti flottanti funzionanti e trascinabili: Light, Segmented (Punti/Linee/Rete), Range, Stepper, Hold to pulse, Gravity.
