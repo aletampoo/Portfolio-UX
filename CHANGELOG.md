@@ -2,6 +2,9 @@
 
 Versioning semantico: MAJOR.MINOR.PATCH (es. v1.1.0 = nuova funzione, v1.0.1 = correzione).
 
+## v10.0.2
+- Nuova favicon (foto profilo blu) e icona per la home di iPhone.
+
 ## v10.0.1
 - Lingua predefinita sempre inglese (la scelta IT vale solo per la sessione).
 - Fix "Hold to pulse": ora funziona tutte le volte, non solo la prima.
